@@ -21,11 +21,11 @@ Website countdown bertema Tahun Baru 2027 yang dibuat menggunakan HTML, CSS, dan
 2. Buka file "index.html".
 3. Jalankan website melalui browser.
 
-📸 Preview
+## 📸 Preview
 
 Berikut tampilan website Countdown Tahun Baru 2027:
 
-"Preview" (preview.jpg)
+![Preview](preview.jpg)
 
 📌 Informasi
 
