@@ -1,4 +1,3 @@
-# new-year-2027-countdown
 🎆 Website Countdown Tahun Baru 2027
 
 Website countdown bertema Tahun Baru 2027 yang dibuat menggunakan HTML, CSS, dan JavaScript.
@@ -20,13 +19,13 @@ Website countdown bertema Tahun Baru 2027 yang dibuat menggunakan HTML, CSS, dan
 
 1. Download atau clone repository ini.
 2. Buka file "index.html".
-3. Website akan langsung berjalan melalui browser.
+3. Jalankan website melalui browser.
 
 📸 Preview
 
 Berikut tampilan website Countdown Tahun Baru 2027:
 
-"Preview Website" (https://raw.githubusercontent.com/Jeremykoresh/new-year-2027-countdown/main/preview.jpg)
+"Preview" (preview.jpg)
 
 📌 Informasi
 
@@ -34,5 +33,6 @@ Proyek ini dibuat sebagai karya pembelajaran dan eksplorasi web development.
 
 ---
 
-Selamat Tahun Baru 2027! 🎉
-Terima kasih sudah berkunjung! ❤️
+🎉 Selamat Tahun Baru 2027!
+
+Terima kasih sudah berkunjung! ❤️ 
